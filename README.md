@@ -3,7 +3,7 @@
 
 ## Inhalt
 - 10 feste Werbebilder (`slide-01.jpg` bis `slide-10.jpg`)
-- TV-Präsentation im 16:9-Querformat mit Märchenrahmen und Tapferem Schneiderlein
+- TV-Präsentation im 16:9-Querformat mit TV-Vollbild ohne Rahmen und Tapferem Schneiderlein
 - automatische Bildwechsel, Pause, Zurück/Weiter und Vollbild
 - WLAN-Fotoübertragung vom Handy oder Laptop
 - zusätzlich übertragene Bilder erscheinen in der TV-Diashow
