@@ -3,6 +3,7 @@
 
 ## Inhalt
 - 10 feste Werbebilder (`slide-01.jpg` bis `slide-10.jpg`)
+- Weihnachtsmarkt-Werbevideo (MP4) wird zuerst abgespielt; danach laufen die Bilder automatisch weiter
 - TV-Präsentation im 16:9-Querformat mit TV-Vollbild ohne Rahmen und Tapferem Schneiderlein
 - automatische Bildwechsel, Pause, Zurück/Weiter und Vollbild
 - WLAN-Fotoübertragung vom Handy oder Laptop
