@@ -40,3 +40,9 @@ Die WLAN-Übertragung läuft über einen Cloudflare Worker und eine KV-Datenbank
 - Hochgeladene Bilder erscheinen nach wenigen Sekunden automatisch
 - WLAN-Bilder in der Verwaltungsansicht mit `×` löschen
 
+
+
+**Zusätzliches Video:** `Weihnachtsmarkt_Werbevideo_3_komprimiert.mp4` wurde für bessere TV-Kompatibilität auf 1280×720, H.264 (MP4) mit AAC-Ton komprimiert und automatisch in die TV-Präsentation aufgenommen. Die Reihenfolge ist: Video 1, Video 2, Video 3, danach die 10 Werbebilder.
+
+
+Neues Werbevideo 4 hinzugefügt. Es wurde für die Web-/TV-Wiedergabe auf H.264 MP4 (1280×720, AAC-Ton) komprimiert. Die Videos laufen vor der anschließenden Bilderschleife.
